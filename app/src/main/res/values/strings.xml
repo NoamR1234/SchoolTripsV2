@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">טיולים בית-ספריים</string>
+    <string name="first_name">שם פרטי</string>
+    <string name="last_name">שם משפחה</string>
+    <string name="email">אימייל</string>
+    <string name="password">סיסמה</string>
+    <string name="choose_role">אני נרשם/ת בתור</string>
+    <string name="student">תלמיד/ה</string>
+    <string name="teacher">מורה</string>
+    <string name="grade">כיתה</string>
+    <string name="allergies_question">האם יש אלרגיות / דברים נוספים שזקוקים לטיפול?</string>
+    <string name="allergy_details">פירוט אלרגיה / דגש רפואי</string>
+    <string name="teacher_passcode">קוד בית-ספרי סודי</string>
+    <string name="teacher_pending">חשבון מורה ייפתח לאחר אישור מנהל</string>
+    <string name="register">יצירת משתמש</string>
+    <string name="login">כבר יש לי משתמש - התחברות</string>
+    <string name="feed_title">הטיולים הקרובים</string>
+    <string name="create_trip">טיול חדש</string>
+    <string name="profile">הפרופיל שלי</string>
+    <string name="trip_image">תמונת הטיול</string>
+    <string name="attending">מגיע/ה</string>
+    <string name="not_attending">לא מגיע/ה</string>
+    <string name="camera">צילום תמונה</string>
+    <string name="gallery">בחירה מהגלריה</string>
+    <string name="trip_title">כותרת הטיול</string>
+    <string name="trip_description">תיאור הפעילות</string>
+    <string name="trip_location">מיקום</string>
+    <string name="pick_location">בחירת מיקום במפה</string>
+    <string name="pick_date">תאריך הטיול</string>
+    <string name="departure_time">שעת יציאה</string>
+    <string name="return_time">שעת חזרה</string>
+    <string name="equipment_hint">ציוד נדרש (פריט בכל שורה)</string>
+    <string name="chaperones_hint">מורים מלווים ותפקיד (מורה בכל שורה)</string>
+    <string name="publish">פרסום הטיול</string>
+    <string name="trip_details">פרטי הטיול</string>
+    <string name="equipment">ציוד נדרש</string>
+    <string name="chaperones">מורים מלווים</string>
+    <string name="map">מיקום על המפה</string>
+    <string name="rsvp_question">מגיעים לטיול?</string>
+    <string name="rsvp_locked">השאלון ננעל - נותרו פחות מ-48 שעות לטיול</string>
+    <string name="open_dashboard">מעבר לדאשבורד</string>
+    <string name="decline_title">סיבת אי-הגעה</string>
+    <string name="decline_reason">מה הסיבה? (חובה)</string>
+    <string name="send">שליחה</string>
+    <string name="cancel">ביטול</string>
+    <string name="medical_profile">פרופיל רפואי</string>
+    <string name="save">שמירת שינויים</string>
+    <string name="logout">התנתקות</string>
+    <string name="dashboard">דאשבורד מורה</string>
+    <string name="answered">ענו</string>
+    <string name="pending">טרם ענו</string>
+    <string name="attending_count">מגיעים</string>
+    <string name="not_attending_count">נעדרים</string>
+    <string name="filter_by_grade">סינון לפי כיתה</string>
+    <string name="not_attending_tab">לא מגיעים</string>
+    <string name="allergies_tab">תלמידים עם אלרגיות</string>
+
+    <string-array name="grades">
+        <item>י\'1</item>
+        <item>י\'2</item>
+        <item>י\'3</item>
+        <item>י\"א1</item>
+        <item>י\"א2</item>
+        <item>י\"א3</item>
+        <item>י\"ב1</item>
+        <item>י\"ב2</item>
+        <item>י\"ב3</item>
+    </string-array>
+
+    <string-array name="grades_filter">
+        <item>כל השכבה</item>
+        <item>י\'1</item>
+        <item>י\'2</item>
+        <item>י\'3</item>
+        <item>י\"א1</item>
+        <item>י\"א2</item>
+        <item>י\"א3</item>
+        <item>י\"ב1</item>
+        <item>י\"ב2</item>
+        <item>י\"ב3</item>
+    </string-array>
+</resources>
